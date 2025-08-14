@@ -1,0 +1,4 @@
+1. Explore the Client Info Module
+2. Try creating new Division 
+3. Try creating new Site
+4. 

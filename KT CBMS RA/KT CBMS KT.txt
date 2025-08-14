@@ -1,0 +1,67 @@
+Already Completed ✅
+1. CBMS Dashboard and RFP Module
+
+Pending Tasks 🅿️
+1. CBMS Queues
+2. Invoice Registration
+3. Data Efficiency 
+4. Contracts
+5. GRM
+6. Budget
+7. DSSR
+8. UCA
+9. Action Tracker
+10. Help Desk
+
+
+# Abbreviation
+1. RA => Resource Advisor
+2. 
+
+
+
+# CBMS Queues Notes
+1. Different Tracks to Development (T1,T2,T3,T4)=>{Staging} => based on projects
+2. First staging in Track3 => Track1 => Staging(if everything is working fine) => Production
+3. Earlier =>
+	Incoming | Variance | Exceptions
+   Now Feature => 
+	Incoming | Exceptions (One Tab)
+	Variance (Separate Tab) => Will show when user click on the Invoice Module
+4. 
+
+
+
+
+
+# Client Info Module
+1. Created one KT Test Division
+2. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GIT Hub url fo rSchneider:
+https://github.com/SE-Sustainability-Business
+ 
+ 
+ 
+url: https://github.com/SE-Sustainability-Business/cbms-net.git
+Branch: tk1-ci
+ 
+
+
+
+
+

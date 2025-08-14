@@ -1,0 +1,5 @@
+# Investigate missing service periods in reports
+
+## Doubts
+1. What is Service Periods
+2. 
