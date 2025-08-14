@@ -2,4 +2,6 @@
 
 ## Doubts
 1. What is Service Periods
-2. 
+2. What is ICR Mapping?
+3. What are IC records ? 
+4. 
